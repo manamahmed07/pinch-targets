@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "pinch-targets: pinch analysis energy targets with surplus-heat and heat-engine targeting"
+type: software
+authors:
+  - family-names: Ahmed
+    given-names: Manam
+version: 0.1.0
+date-released: 2026-12-31
+license: MIT
+keywords:
+  - pinch analysis
+  - heat integration
+  - problem table algorithm
+  - composite curves
+  - waste heat recovery
+  - exergy
+abstract: >-
+  Python package for pinch analysis energy targeting: problem table algorithm,
+  composite and grand composite curves, dTmin sweep, and targeting of the
+  surplus heat below the pinch (temperature profile, exergy and heat-engine
+  power) after maximum process-to-process heat recovery.

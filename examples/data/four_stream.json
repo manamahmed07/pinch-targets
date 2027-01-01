@@ -1,0 +1,9 @@
+{
+  "description": "Four-stream example problem (Kemp, 2007). Temperatures in deg C, CP in kW/K.",
+  "streams": [
+    {"name": "H1", "supply_temp": 170, "target_temp": 60, "cp": 3.0},
+    {"name": "H2", "supply_temp": 150, "target_temp": 30, "cp": 1.5},
+    {"name": "C1", "supply_temp": 20, "target_temp": 135, "cp": 2.0},
+    {"name": "C2", "supply_temp": 80, "target_temp": 140, "cp": 4.0}
+  ]
+}

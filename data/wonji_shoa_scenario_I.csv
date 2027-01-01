@@ -1,0 +1,29 @@
+# Stream data, Wonji-Shoa steam turbine cogeneration plant, Scenario I (Grid ON, Factory ON).
+# Transcribed without change from Table A1 ("Stream result data for the HEN (Scenario I, cf Figure 2)") of:
+# Sharew, S.S., Di Pretoro, A., Yimam, A., Negny, S., Montastruc, L. (2024). Combining Exergy and Pinch
+# Analysis for the Operating Mode Optimization of a Steam Turbine Cogeneration Plant in Wonji-Shoa,
+# Ethiopia. Entropy 26(6), 453. https://doi.org/10.3390/e26060453  (CC BY 4.0)
+# Retrieved 2026-12-31 from https://www.mdpi.com/1099-4300/26/6/453/htm
+# Columns as published: stream number, type, state (L liquid, V vapour, LV two-phase),
+# heat capacity flowrate m*Cp [MW/degC], inlet and outlet temperature [degC], heat load Q [MW].
+stream,type,state,mcp_MW_per_C,t_in_C,t_out_C,q_MW
+31,Cold,V,0.0386,134.105,138.053,0.1526
+27,Cold,L,0.0419,46.156,121.091,3.0620
+20,Cold,L,39.0877,46.065,46.075,0.3909
+1,Cold,L,0.0628,25.000,90.336,4.1029
+3,Cold,L,0.2081,91.803,291.477,41.5614
+10,Cold,V,0.0863,237.251,511.982,23.6963
+5,Cold,L,0.2656,180.000,730.537,146.2280
+4,Hot,L,0.2181,291.477,180.000,24.3143
+13,Hot,V,0.2250,175.949,138.053,8.5279
+23,Hot,V,0.3058,134.105,124.091,3.0620
+19,Hot,LV,1983.750,46.085,46.075,19.8375
+24,Hot,L,0.0058,124.091,46.075,0.4557
+28,Hot,L,0.0411,121.091,95.000,1.0726
+30,Hot,V,11.3234,138.053,134.005,45.8372
+14,Hot,L,0.0895,134.005,90.336,3.9057
+29,Hot,L,0.04090,95.000,90.336,0.1908
+25,Hot,LV,45.6022,46.085,46.075,0.4560
+35,Hot,V,0.0091,237.251,175.949,0.5561
+6,Hot,V,0.1099,730.537,514.982,23.6963
+15,Hot,V,0.0659,358.743,134.005,14.8014

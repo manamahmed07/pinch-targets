@@ -1,0 +1,10 @@
+# Illustrative process plant with a reactor loop and a dryer. The numbers are
+# invented for demonstration and do not describe a real plant.
+# temperatures in deg C, CP in kW/K
+name,supply_temp,target_temp,cp
+Reactor effluent,320,120,10.0
+Dryer exhaust,180,70,14.0
+Product rundown,140,40,5.0
+Reactor feed,60,300,11.0
+Dryer air,20,160,4.0
+Boiler feedwater,30,110,3.0

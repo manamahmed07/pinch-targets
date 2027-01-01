@@ -1,0 +1,7 @@
+# Four-stream example problem (Kemp, Pinch Analysis and Process Integration, 2nd ed., 2007)
+# temperatures in deg C, CP in kW/K
+name,supply_temp,target_temp,cp
+H1,170,60,3.0
+H2,150,30,1.5
+C1,20,135,2.0
+C2,80,140,4.0
